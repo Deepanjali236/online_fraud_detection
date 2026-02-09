@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.env
+
+# --- Data ---
+# We ignore the large CSV file because GitHub has a 100MB limit
+data/onlinefraud.csv
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# --- Streamlit ---
+.streamlit/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
